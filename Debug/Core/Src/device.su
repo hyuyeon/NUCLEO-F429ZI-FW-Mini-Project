@@ -1,0 +1,2 @@
+../Core/Src/device.c:5:6:LED_Init	4	static
+../Core/Src/device.c:12:6:KEY_Init	4	static

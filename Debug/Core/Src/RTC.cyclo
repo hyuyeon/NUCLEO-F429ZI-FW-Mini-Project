@@ -1,0 +1,4 @@
+../Core/Src/RTC.c:14:6:RTC_SetDateTime	1
+../Core/Src/RTC.c:35:6:RTC_PrintDateTime	1
+../Core/Src/RTC.c:52:6:RTC_PrintTime	1
+../Core/Src/RTC.c:67:6:RTC_SetAlarm	1

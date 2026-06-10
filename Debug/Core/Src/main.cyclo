@@ -1,0 +1,11 @@
+../Core/Src/main.c:83:6:run_washing_machine	3
+../Core/Src/main.c:104:6:exit_washing_machine	1
+../Core/Src/main.c:128:5:main	1
+../Core/Src/main.c:247:6:SystemClock_Config	3
+../Core/Src/main.c:294:13:MX_ETH_Init	2
+../Core/Src/main.c:343:13:MX_I2C1_Init	4
+../Core/Src/main.c:391:13:MX_RTC_Init	5
+../Core/Src/main.c:473:13:MX_USART3_UART_Init	2
+../Core/Src/main.c:506:13:MX_USB_OTG_FS_PCD_Init	2
+../Core/Src/main.c:541:13:MX_GPIO_Init	1
+../Core/Src/main.c:601:6:Error_Handler	1
